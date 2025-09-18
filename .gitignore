@@ -1,0 +1,14 @@
+# Dependencies
+/node_modules
+
+# Environment variables
+.env
+
+# Log files and temporary files
+npm-debug.log*
+.DS_Store
+*.log
+/uploads
+
+
+package-lock.json
